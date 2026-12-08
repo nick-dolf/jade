@@ -16,19 +16,19 @@ header {
 }
 
 .link-about {
-  font-size: 3.2rem;
+  font-size: 4rem;
 
   @include medium {
-    font-size: 5rem;
+    font-size: 7rem;
   }
 }
 
 .link-home {
-  font-size: 3.2rem;
+  font-size: 4rem;
   text-align: right;
 
   @include medium {
-    font-size: 5rem;
+    font-size: 7rem;
   }
 }
 
