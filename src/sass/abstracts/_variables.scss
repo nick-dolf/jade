@@ -19,7 +19,13 @@
   font-weight: normal;
   font-style: italic;
 }
-
+@font-face {
+  font-family: Maragsa;
+  src:  url('../fonts/Maragsa/MaragsaDisplay-GO6PD.otf');
+  font-display: swap;
+  font-weight: normal;
+  font-style: italic;
+}
 // Colors
 $white: white;
 $black: black;
